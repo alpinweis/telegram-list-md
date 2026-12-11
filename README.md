@@ -196,6 +196,7 @@ Ratingul canalelor Telegram în Moldova / Рейтинг Telegram каналов
 * [@infotraficmoldova](https://t.me/infotraficmoldova) - INFOTRAFIC MOLDOVA
 * [@kinoreliz](https://t.me/kinoreliz) - Уведомления о выходе цифровых релизов художественных и документальных фильмов
 * [@kishinev24](https://t.me/kishinev24) - Кишинев 24
+* [@kmzero_md](https://t.me/kmzero_md) - KmZero: știri auto din Moldova și din lume, prețul carburanților zilnic, cozile la frontieră
 * [@live_chisinau](https://t.me/live_chisinau) - Кишинев Live
 * [@md_healthlife](https://t.me/md_healthlife) - Секреты здоровья
 * [@MoldovaOffers](https://t.me/moldovaOffers) - Reduceri MD / Cкидки в супермаркетах Кишинева
@@ -273,6 +274,7 @@ Ratingul canalelor Telegram în Moldova / Рейтинг Telegram каналов
 * [@Date_Elevi_Bot](https://t.me/Date_Elevi_Bot) - Bot al studenților Centrului de Excelență in informatică
 * [@DexRoBot](https://t.me/DexRoBot) - DEX Bot
 * [@InfomdBot](https://t.me/InfomdBot) - InfoMD bot Moldova
+* [@kmzero_md_bot](https://t.me/kmzero_md_bot) - KmZero bot: cele mai ieftine benzinării lângă tine, prețul carburanților azi, cozile la frontieră, alerte de preț
 * [@maibusinessbot](https://t.me/maibusinessbot) - MAIBusinessBot. Балансы, выписки, уведомления
 * [@NovelCoronaVirusBot](https://t.me/NovelCoronaVirusBot) -  Aктуальная статистика распространения коронавируса
 * [@PostaMoldovei_Bot](https://t.me/PostaMoldovei_Bot) - Bot oficial Poșta Moldovei
