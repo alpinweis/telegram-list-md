@@ -196,6 +196,7 @@ Ratingul canalelor Telegram în Moldova / Рейтинг Telegram каналов
 * [@infotraficmoldova](https://t.me/infotraficmoldova) - INFOTRAFIC MOLDOVA
 * [@kinoreliz](https://t.me/kinoreliz) - Уведомления о выходе цифровых релизов художественных и документальных фильмов
 * [@kishinev24](https://t.me/kishinev24) - Кишинев 24
+* [@kmzero_md](https://t.me/kmzero_md) - KmZero: știri auto din Moldova și din lume, prețul carburanților zilnic, cozile la frontieră
 * [@live_chisinau](https://t.me/live_chisinau) - Кишинев Live
 * [@md_healthlife](https://t.me/md_healthlife) - Секреты здоровья
 * [@MoldovaOffers](https://t.me/moldovaOffers) - Reduceri MD / Cкидки в супермаркетах Кишинева
