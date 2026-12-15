@@ -270,12 +270,11 @@ Ratingul canalelor Telegram în Moldova / Рейтинг Telegram каналов
 * [@alertacutremur_bot](https://t.me/alertacutremur_bot) - Alerte de cutremur de la Insitutul Național de Cercetare pentru Fizica Pământului
 * [@bot1xbetBot](https://t.me/bot1xbetBot) - 1xBet  bot. Pariuri sportive
 * [@chisinau_bot](https://t.me/chisinau_bot) - Chișinău bot / Кишиневский городской бот
-* [@coronavirustats_bot](https://t.me/coronavirustats_bot) - Coronavirus Bot
 * [@Date_Elevi_Bot](https://t.me/Date_Elevi_Bot) - Bot al studenților Centrului de Excelență in informatică
 * [@DexRoBot](https://t.me/DexRoBot) - DEX Bot
+* [@indicii_contorului_de_gaze_bot](https://t.me/indicii_contorului_de_gaze_bot) - Chișinău Gaz - Indicii contorului de gaze
 * [@InfomdBot](https://t.me/InfomdBot) - InfoMD bot Moldova
 * [@kmzero_md_bot](https://t.me/kmzero_md_bot) - KmZero bot. Cele mai ieftine benzinării lângă tine, prețul carburanților azi, cozi la frontieră, alerte de preț
 * [@maibusinessbot](https://t.me/maibusinessbot) - MAIBusinessBot. Балансы, выписки, уведомления
-* [@NovelCoronaVirusBot](https://t.me/NovelCoronaVirusBot) -  Aктуальная статистика распространения коронавируса
 * [@PostaMoldovei_Bot](https://t.me/PostaMoldovei_Bot) - Bot oficial Poșta Moldovei
 * [@roataway_bot](https://t.me/roataway_bot) - Timpul de așteptare la stațiile transportului public din Chișinău
