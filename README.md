@@ -248,6 +248,7 @@ Ratingul canalelor Telegram în Moldova / Рейтинг Telegram каналов
 * [@gsmsale2](https://t.me/gsmsale2) - Piața GSM / GSM рынок
 * [@instagrammd](https://t.me/instagrammd) - Promovare reciprocă pe Instagram / Взаимное продвижение в Instagram
 * [@lucrumoldova](https://t.me/lucrumoldova) - Lucru Moldova / Работа Молдова
+* [@MamaChatMD](https://t.me/mamachatmd) - Grup pentru mame și viitoare mămici din Moldova. Ghiduri gratuite mamachat.md / Чат мам и будущих мам в Молдове
 * [@maniuqr](https://t.me/maniuqr) - Manichiura / Маникюр
 * [@moldge](https://t.me/moldge) - Moldoveni din Germania
 * [@oferteimobiliarenoi](https://t.me/oferteimobiliarenoi) - Oferte Imobiliare / Предложения Недвижимости
