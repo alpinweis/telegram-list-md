@@ -225,6 +225,7 @@ Ratingul canalelor Telegram în Moldova / Рейтинг Telegram каналов
 * [@wtfmoldova](https://t.me/wtfmoldova) - WTF Moldova?!
 * [@Ungureanu112](https://t.me/Ungureanu112) - Ungureanu 112. Accidente, crime, corupție, poliție
 * [@VesteSBrand](https://t.me/VesteSBrand) - Haine și încălțăminte sportivă / Спортивная одежда и обувь
+* [@vo_vse_skidki_md](https://t.me/vo_vse_skidki_md) - Reduceri și oferte din Moldova / Скидки и акции в Молдове
 
 -------------
 
@@ -244,6 +245,7 @@ Ratingul canalelor Telegram în Moldova / Рейтинг Telegram каналов
 * [@fotomaxmd](https://t.me/fotomaxmd) - Fotomax
 * [@fotovideoMD](https://t.me/fotovideoMD) - Servicii foto-video. Oferte, cereri / Услуги фото-видео
 * [@friends_md](https://t.me/friends_md) - Friends.md
+* [@gaseste_chisinau](https://t.me/gaseste_chisinau) - Anunțuri, servicii și schimburi în Chișinău / Объявления, услуги и обмен в Кишинёве
 * [@GBMOnline](https://t.me/GBMOnline) - Город без Маршруток
 * [@gsmsale2](https://t.me/gsmsale2) - Piața GSM / GSM рынок
 * [@instagrammd](https://t.me/instagrammd) - Promovare reciprocă pe Instagram / Взаимное продвижение в Instagram
